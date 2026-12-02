@@ -1,0 +1,40 @@
+FreaxOS 2026 — licence / license
+================================
+
+FR
+--
+FreaxOS 2026 est un logiciel libre ; vous pouvez le redistribuer et le
+modifier selon les termes de la Licence Publique Générale GNU version 2
+(GNU GPL v2), publiée par la Free Software Foundation — le même choix de
+licence que Linus Torvalds pour la version 0.12 de son noyau en février
+1992, acte fondateur que ce projet pédagogique célèbre.
+
+Ce programme est distribué dans l'espoir qu'il sera utile, mais SANS AUCUNE
+GARANTIE ; sans même la garantie implicite de COMMERCIALISATION ou
+d'ADÉQUATION À UN USAGE PARTICULIER. Voir la GNU GPL v2 pour plus de
+détails (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
+
+Note d'attribution : FreaxOS est un hommage éducatif indépendant. Il n'est
+ni le noyau Linux, ni un dérivé de son code source ; les faits historiques
+cités (dates, citations Usenet, renommage par Ari Lemmke, mascotte Tux par
+Larry Ewing en 1996) appartiennent à leurs auteurs et à la communauté du
+noyau Linux.
+
+EN
+--
+FreaxOS 2026 is free software; you can redistribute it and/or modify it
+under the terms of the GNU General Public License version 2 (GNU GPL v2)
+as published by the Free Software Foundation — the same licensing choice
+Linus Torvalds made for kernel version 0.12 in February 1992, the founding
+act this educational project celebrates.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU GPL v2 for details
+(https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
+
+Attribution note: FreaxOS is an independent educational tribute. It is
+neither the Linux kernel nor derived from its source code; the historical
+facts cited (dates, Usenet quotes, the renaming by Ari Lemmke, the Tux
+mascot by Larry Ewing in 1996) belong to their authors and to the Linux
+kernel community.
