@@ -1,0 +1,151 @@
+ ____                 ___  ___  ____ 
+|  _ \ _ __ ___  ___ / _ \/ _ \/ ___|
+| | | | '__/ _ \/ _ \ | | | | | \___ \
+| |_| | | |  __/  __/ |_| | |_| |___) |
+|____/|_|  \___|\___|\__\_\___/|____/ 
+FreaxOS 2026 v1.0.0-freax (freax) — the 0.12 spirit, rebuilt for developers
+Inspire du noyau Linux 0.12 (GNU GPL, fevrier 1992).
+Inspired by the Linux 0.12 kernel (GNU GPL, February 1992).
+Build 2026-11-19 | plateforme : hosted simulator
+Module : FreaxCore C (fallback) - compilez avec cargo pour Rust
+
+Bienvenue sur FreaxOS 2026 - Welcome to FreaxOS 2026
+"Le noyau de 1992, reconstruit pour les developpeurs de 2026."
+Tapez 'help' pour la liste des commandes. / Type 'help'.
+FR : pid 1 = shell « freaxsh ». Aide : help. Histoire : about.
+EN : pid 1 = the freaxsh shell. Help: help. History: about.
+
+freax:/> help
+
+Commandes / Commands :
+  help       : aide des commandes / command help
+  version    : version du noyau / kernel version
+  uname      : nom du systeme / system name
+  uptime     : temps de fonctionnement / uptime
+  date       : date de build + uptime
+  whoami     : utilisateur courant / current user
+  sysinfo    : resume systeme / system summary
+  mem        : statistiques memoire / memory stats
+  ps         : taches en cours / running tasks
+  ls         : liste un dossier / list a directory
+  cd         : change de dossier / change directory
+  pwd        : dossier courant / working directory
+  cat        : affiche un fichier / print a file
+  write      : ecrit un fichier / write a file
+  touch      : cree un fichier vide / create an empty file
+  mkdir      : cree un dossier / create a directory
+  rm         : supprime un fichier / remove a file
+  echo       : affiche ses arguments / print arguments
+  crc32      : CRC32 (module Rust ou C) / CRC32 checksum
+  tux        : affiche Tux / show the mascot
+  demo       : demo d'ordonnanceur / scheduler demo
+  sleep      : pause N secondes / pause N seconds
+  clear      : efface l'ecran / clear screen
+  history    : dernieres commandes / recent commands
+  license    : licence GPL v2
+  reboot     : redemarre / reboot
+  halt       : eteint FreaxOS / shut FreaxOS down
+  about      : histoire 1991-2026 / the 1991-2026 story
+  justforfun : l'annonce du 25 aout 1991 / the 1991 Usenet post
+  tanenbaum  : le debat de janvier 1992 / the 1992 debate
+  freax      : pourquoi « Freax » ? / why "Freax"?
+  v012       : 0.12 passe en GPL (fev. 1992) / 0.12 goes GPL
+
+FR : cat /etc/motd, cat /proc/version, demo pour voir l'ordonnanceur.
+EN : cat /etc/motd, cat /proc/version, demo to watch the scheduler.
+
+freax:/> justforfun
+
+comp.os.minix - 25 aout 1991 - 25 August 1991
+De Linus Benedict Torvalds :
+"Hello everybody out there using minix -
+ I'm doing a (free) operating system (just a hobby, won't be big
+ and professional like gnu)... I'd like any feedback on things
+ people like/dislike in minix, as my OS resembles it somewhat..."
+
+FR : « juste un hobby ». 35 ans plus tard, le hobby fait tourner
+     le monde. FreaxOS 2026 rejoue ce moment avec ses propres mains.
+EN : "just a hobby". Thirty-five years later, the hobby runs the
+     world. FreaxOS 2026 replays that moment, hands-on.
+
+freax:/> tux
+   _____
+  /     \        .---.
+ | () () |       |o o|
+  \  ^  /        (   )
+   |||||          \_/ ~
+   |||||       .-""""""-.
+  _/___\_     /  FreaxOS \
+ (  TUX  )    \  2026    /
+  `"""""`      '-.,___,.-'
+Mascotte : Tux par Larry Ewing (1996) — hommage. / Tux by Larry Ewing (1996), tribute.
+freax:/> ls /
+tmp/  home/  bin/  etc/  proc/  
+freax:/> cat /proc/version
+FreaxOS version 1.0.0-freax (freax)
+inspired by Linux 0.12 - GNU GPL, February 1992
+compiled 2026-11-19 for hosted simulator
+freax:/> ps
+PID  NAME           STATE  TICKS
+  1    init           RUN 0
+freax:/> mem
+
+Heap / Tas :
+  total 4194304 | used 39376 | free 4153168 | peak 39376 octets/bytes
+  allocs 54 | frees 0 | fails 0 | blocks 55 | leaks 54
+  integrite / integrity : OK
+
+freax:/> history
+   1  help
+   2  justforfun
+   3  tux
+   4  ls /
+   5  cat /proc/version
+   6  ps
+   7  mem
+   8  history
+freax:/> demo
+
+FR : trois taches round-robin (sleep 2 ticks/pas). Voici le partage :
+EN : three round-robin tasks (sleep 2 ticks/step). Watch the interleave:
+
+task-3 tick 1
+task-2 tick 1
+task-1 tick 1
+task-3 tick 2
+task-2 tick 2
+task-1 tick 2
+task-3 tick 3
+task-2 tick 3
+task-1 tick 3
+task-3 tick 4
+task-2 tick 4
+task-1 tick 4
+task-3 tick 5
+task-2 tick 5
+task-1 tick 5
+task-3 tick 6
+task-2 tick 6
+task-1 tick 6
+task-3 tick 7
+task-2 tick 7
+task-1 tick 7
+task-3 tick 8
+task-2 tick 8
+task-1 tick 8
+
+FR : 3 taches finies — tours fair-play : 8/8/8 ticks.
+EN : 3 tasks done — fair slices: 8/8/8.
+
+freax:/> ps
+PID  NAME           STATE  TICKS
+  1    init           RUN 0
+freax:/> uptime
+up 0.16 s (16 ticks, 29 commutations / switches)
+freax:/> halt
+FreaxOS s'arrete / FreaxOS is shutting down...
+
+Nettoyage / cleanup : taches (tasks), vfs, rapport memoire...
+Fuites restantes / remaining leaks : 1 bloc(s)
+Pic memoire / memory peak : 141328 / 4194304 octets | allocs=63 frees=62
+* FreaxOS terminé proprement / FreaxOS exited cleanly.

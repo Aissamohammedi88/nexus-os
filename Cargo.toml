@@ -1,0 +1,15 @@
+[package]
+name = "freax_rust"
+version = "1.0.0"
+edition = "2021"
+description = "FreaxOS 2026 optional Rust core module (CRC32 + Tux mascot), no_std staticlib"
+license = "GPL-2.0"
+
+[lib]
+name = "freax_rust"
+crate-type = ["staticlib"]
+
+[profile.release]
+panic = "abort"
+lto = true
+codegen-units = 1
